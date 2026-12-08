@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#fdf2f6" />
+  <title>Pra você, Thabata</title>
+  <style>
+    :root {
+      --bg: #fdf2f6;
+      --card: #ffffff;
+      --text: #4a2b3a;
+      --muted: #8a6275;
+      --accent: #e0789c;
+      --accent-soft: #f8d7e4;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Georgia", "Palatino Linotype", serif;
+      line-height: 1.6;
+    }
+
+    section {
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 64px 24px;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 8vw, 3rem);
+      font-weight: 700;
+      color: var(--accent);
+      line-height: 1.2;
+    }
+
+    h2 {
+      font-size: 1.6rem;
+      color: var(--accent);
+      margin-bottom: 18px;
+    }
+
+    p { font-size: 1.05rem; margin-bottom: 14px; }
+
+    .hero {
+      min-height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .hero .sub {
+      color: var(--muted);
+      font-style: italic;
+      margin-top: 10px;
+    }
+
+    .photo {
+      width: 100%;
+      max-width: 420px;
+      border-radius: 24px;
+      box-shadow: 0 12px 30px rgba(74, 43, 58, 0.15);
+      margin: 24px auto 0;
+      display: block;
+    }
+
+    .likes {
+      list-style: none;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-top: 8px;
+    }
+
+    .likes li {
+      background: var(--card);
+      border-radius: 18px;
+      padding: 16px 12px;
+      font-size: 1rem;
+      box-shadow: 0 4px 14px rgba(74, 43, 58, 0.08);
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-top: 8px;
+    }
+
+    .gallery img {
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      object-fit: cover;
+      border-radius: 18px;
+      box-shadow: 0 6px 16px rgba(74, 43, 58, 0.12);
+    }
+
+    .letter {
+      background: var(--card);
+      border-radius: 24px;
+      padding: 32px 24px;
+      text-align: left;
+      box-shadow: 0 10px 24px rgba(74, 43, 58, 0.1);
+    }
+
+    .sign {
+      text-align: right;
+      color: var(--accent);
+      font-style: italic;
+      margin-top: 16px;
+    }
+
+    footer {
+      padding: 32px 24px 56px;
+      text-align: center;
+      color: var(--muted);
+      font-style: italic;
+    }
+  </style>
+</head>
+<body>
+
+  <section class="hero">
+    <h1>Pra você, Thabata</h1>
+    <p class="sub">um cantinho só nosso</p>
+    <img class="photo" src="fotos/bolo.jpg" alt="Nós dois na festa de 15 anos, com o bolo cor-de-rosa" />
+  </section>
+
+  <section>
+    <h2>Coisas que eu sei que você ama</h2>
+    <ul class="likes">
+      <li>Gatinhos 🐱</li>
+      <li>Jardim e perfume 🌷</li>
+      <li>Chocolate branco 🍫</li>
+      <li>Pintar 🎨</li>
+      <li>Santa Teresinha ✨</li>
+      <li>Hello Kitty 🎀</li>
+      <li>Animes 📺</li>
+      <li>Te amo, sempre 💗</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Nossos momentos</h2>
+    <div class="gallery">
+      <img src="fotos/espelho.jpg" alt="Selfie no espelho" />
+      <img src="fotos/selfie.jpg" alt="Selfie sorrindo juntos" />
+      <img src="fotos/voluntarios.jpg" alt="Nós dois de colete laranja" />
+    </div>
+  </section>
+
+  <section>
+    <h2>Pra você</h2>
+    <div class="letter">
+      <p>Thay, cada dia com você é um dos melhores da minha vida.</p>
+      <p>Você tem um brilho que eu vejo todo dia. Eu queria que você soubesse o quanto eu admiro a sua fé, a sua força e o seu jeito de cuidar das pessoas.</p>
+      <p>Obrigado por tudo, por me escutar, por rir comigo e por ser exatamente quem você é.</p>
+      <p class="sign">Te amo, Nicollas 💗</p>
+    </div>
+  </section>
+
+  <footer>feito com carinho, pra você</footer>
+
+</body>
+</html>
